@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "totals": {
     "repos": 21,
-    "stars": 1052,
-    "contributors": 73
+    "stars": 1053,
+    "contributors": 74
   },
   "starsByMonth": [],
   "repos": {
@@ -21,7 +21,7 @@
     },
     "CausalInferenceLab.github.io": {
       "stars": 37,
-      "pushed": "2026-12-07T02:36:05Z"
+      "pushed": "2026-12-14T09:32:33Z"
     },
     "causal-inference-in-python-code": {
       "stars": 57,
@@ -64,7 +64,7 @@
       "pushed": "2025-05-14T14:07:31Z"
     },
     "Lang2SQL": {
-      "stars": 138,
+      "stars": 139,
       "pushed": "2026-12-06T00:41:52Z"
     },
     "causal-inference-with-causalML": {
@@ -77,7 +77,7 @@
     },
     "causal-studio": {
       "stars": 23,
-      "pushed": "2026-12-06T15:49:43Z"
+      "pushed": "2026-12-14T12:52:20Z"
     },
     "ccwr": {
       "stars": 3,
